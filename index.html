@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roots & Legacy Tours | Reconecte-se com sua História</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fa-solid fa-tree-subroot"></i> Roots & Legacy
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre Nós</a></li>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#contato" class="btn-nav">Agendar Viagem</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobileMenu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Descubra Suas Raízes. <br><span>Viva Seu Legado.</span></h1>
+            <p>Viagens culturais e de ancestralidade desenhadas para conectar você com o passado, transformando o seu presente.</p>
+            <a href="#destinos" class="btn-primary">Explorar Roteiros</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="features">
+        <div class="container">
+            <h2>Por que escolher a Roots & Legacy?</h2>
+            <div class="grid-features">
+                <div class="feature-card">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    <h3>Roteiros Históricos</h3>
+                    <p>Visitas guiadas a locais históricos marcantes com especialistas em patrimônio cultural.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-dna"></i>
+                    <h3>Turismo de DNA</h3>
+                    <p>Ajudamos você a planejar itinerários baseados nos resultados dos seus testes de ancestralidade.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fa-solid fa-handshake-angle"></i>
+                    <h3>Impacto Local</h3>
+                    <p>Apoiamos comunidades tradicionais e preservamos a cultura local em cada parada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinos" class="tours">
+        <div class="container">
+            <h2>Nossos Próximos Roteiros</h2>
+            <p class="subtitle">Escolha a sua próxima jornada de redescoberta</p>
+            
+            <div class="grid-tours">
+                <div class="tour-card">
+                    <div class="tour-img tour-ghana"></div>
+                    <div class="tour-info">
+                        <h3>Retorno à África Ocidental</h3>
+                        <p class="tour-date"><i class="fa-regular fa-calendar"></i> Outubro de 2026</p>
+                        <p>Uma jornada profunda por Gana, explorando a história, os castelos ancestrais e festivais culturais vibrantes.</p>
+                        <a href="#contato" class="btn-secondary">Saber Mais</a>
+                    </div>
+                </div>
+                <div class="tour-card">
+                    <div class="tour-img tour-bahia"></div>
+                    <div class="tour-info">
+                        <h3>Raízes Afro-Brasileiras</h3>
+                        <p class="tour-date"><i class="fa-regular fa-calendar"></i> Novembro de 2026</p>
+                        <p>Explore a rica herança cultural de Salvador e do Recôncavo Baiano, com foco em gastronomia, música e tradições.</p>
+                        <a href="#contato" class="btn-secondary">Saber Mais</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact">
+        <div class="container">
+            <div class="contact-box">
+                <h2>Comece Sua Jornada</h2>
+                <p>Preencha os dados abaixo e um de nossos especialistas em história familiar entrará em contato.</p>
+                
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nome Completo</label>
+                        <input type="text" id="name" required placeholder="Seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" required placeholder="seu.email@exemplo.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="destino">Destino de Interesse</label>
+                        <select id="destino">
+                            <option value="ghana">África Ocidental (Gana)</option>
+                            <option value="bahia">Raízes Afro-Brasileiras (Bahia)</option>
+                            <option value="outro">Outro / Pesquisa de DNA Personalizada</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-submit">Solicitar Atendimento</button>
+                </form>
+                <div id="formFeedback" class="hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Roots & Legacy Tours. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
